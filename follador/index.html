@@ -34,7 +34,7 @@ a{color:inherit;text-decoration:none}
 
 /* titoli sezione */
 .sec{margin:34px 0 14px;text-align:center}
-.sec span{display:block;color:var(--gold);font-size:.68rem;letter-spacing:.32em;text-transform:uppercase}
+.sec>span{display:block;color:var(--gold);font-size:.68rem;letter-spacing:.32em;text-transform:uppercase}
 .sec h2{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:1.7rem;margin-top:4px}
 
 /* natale */
@@ -88,103 +88,119 @@ footer a{color:var(--gold)}
 .rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
 .rv.on{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.btn::after{animation:none}}
+.lang{position:absolute;top:14px;right:14px;z-index:3;display:flex;gap:4px;background:rgba(13,12,10,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:99px;padding:4px}
+.lang button{background:none;border:0;color:var(--mut);font:600 .72rem Montserrat,sans-serif;letter-spacing:.08em;padding:7px 11px;border-radius:99px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--gold);color:#14110b}
 </style>
 </head>
 <body>
 
 <header class="hero">
+  <div class="lang" role="group" aria-label="Lingua / Language / Idioma"><button type="button" data-l="it">IT</button><button type="button" data-l="en">EN</button><button type="button" data-l="pt">PT</button></div>
   <img src="img/hero.webp" width="1080" height="1350" alt="Calice e bottiglia di Prosecco Follador" fetchpriority="high">
   <div class="hero-in">
     <img class="logo" src="img/logo.webp" width="500" height="263" alt="Follador dal 1769">
-    <h1>Oltre 250 anni di eccellenza<br>sulle colline del Prosecco</h1>
-    <p>Col San Martino · Treviso · Colline UNESCO</p>
+    <h1><span data-t="t0">Oltre 250 anni di eccellenza<br>sulle colline del Prosecco</span></h1>
+    <p><span data-t="t1">Col San Martino · Treviso · Colline UNESCO</span></p>
   </div>
 </header>
 
 <main class="wrap">
 
   <a class="natale rv" href="https://shop.folladorprosecco.com/collections/promo-natalizia" target="_blank" rel="noopener">
-    <span class="pill">PROMO DI NATALE · −15%</span>
-    <h2>Regala un brindisi Follador</h2>
-    <p>Confezioni regalo, Magnum e la Premium Collection con borsa termica.</p>
+    <span class="pill"><span data-t="t2">PROMO DI NATALE · −15%</span></span>
+    <h2><span data-t="t3">Regala un brindisi Follador</span></h2>
+    <p><span data-t="t4">Confezioni regalo, Magnum e la Premium Collection con borsa termica.</span></p>
     <img src="img/natale.webp" width="800" height="800" alt="Confezione regalo Follador" loading="lazy" decoding="async">
-    <span class="btn">Scopri le offerte di Natale</span>
-    <p class="scad" id="scad">Ordina entro l'11 dicembre per riceverlo in tempo per Natale</p>
-    <p class="vialli">Una promo per una buona causa, insieme alla Fondazione Gianluca Vialli</p>
+    <span class="btn"><span data-t="t5">Scopri le offerte di Natale</span></span>
+    <p class="scad" id="scad"><span data-t="t6">Ordina entro l'11 dicembre per riceverlo in tempo per Natale</span></p>
+    <p class="vialli"><span data-t="t7">Una promo per una buona causa, insieme alla Fondazione Gianluca Vialli</span></p>
   </a>
 
-  <div class="sec rv"><span>Shop online</span><h2>I nostri vini</h2></div>
+  <div class="sec rv"><span><span data-t="t8">Shop online</span></span><h2><span data-t="t9">I nostri vini</span></h2></div>
 
   <a class="lk rv" href="https://shop.folladorprosecco.com/" target="_blank" rel="noopener">
     <img src="img/shop.webp" width="800" height="800" alt="Bottiglie Follador" loading="lazy" decoding="async">
-    <span><b>Shop Follador</b><small>Spedizione a casa tua, direttamente dalla cantina</small></span><span class="ar">›</span>
+    <span><b><span data-t="t10">Shop Follador</span></b><small><span data-t="t11">Spedizione a casa tua, direttamente dalla cantina</span></small></span><span class="ar">›</span>
   </a>
   <a class="lk rv" href="https://shop.folladorprosecco.com/collections/superiore" target="_blank" rel="noopener">
     <img src="img/pour.webp" width="800" height="600" alt="Prosecco Superiore versato nel calice" loading="lazy" decoding="async">
-    <span><b>Prosecco Superiore DOCG</b><small>Conegliano Valdobbiadene, i nostri iconici</small></span><span class="ar">›</span>
+    <span><b>Prosecco Superiore DOCG</b><small><span data-t="t12">Conegliano Valdobbiadene, i nostri iconici</span></small></span><span class="ar">›</span>
   </a>
   <a class="lk rv" href="https://shop.folladorprosecco.com/collections/gift-sets" target="_blank" rel="noopener">
     <img src="img/natale.webp" width="800" height="800" alt="Idee regalo Follador" loading="lazy" decoding="async">
-    <span><b>Idee regalo</b><small>Kit, confezioni e Grappa</small></span><span class="ar">›</span>
+    <span><b><span data-t="t13">Idee regalo</span></b><small><span data-t="t14">Kit, confezioni e Grappa</span></small></span><span class="ar">›</span>
   </a>
   <a class="lk rv" href="https://shop.folladorprosecco.com/collections/large-formats" target="_blank" rel="noopener">
     <img src="img/shop.webp" width="800" height="800" alt="Grandi formati Follador" loading="lazy" decoding="async">
-    <span><b>Grandi formati</b><small>Magnum e Jeroboam per le feste</small></span><span class="ar">›</span>
+    <span><b><span data-t="t15">Grandi formati</span></b><small><span data-t="t16">Magnum e Jeroboam per le feste</span></small></span><span class="ar">›</span>
   </a>
 
-  <div class="sec rv"><span>In cantina</span><h2>Le nostre esperienze</h2></div>
+  <div class="sec rv"><span><span data-t="t17">In cantina</span></span><h2><span data-t="t18">Le nostre esperienze</span></h2></div>
 
   <div class="grid">
     <a class="ex rv" href="https://www.folladorprosecco.com/experience-1.html" target="_blank" rel="noopener">
       <img src="img/exp1.webp" width="700" height="467" alt="Degustazione guidata" loading="lazy" decoding="async">
-      <div><b>Degustazione guidata</b><small>5 vini · 1 ora · Metodo Gianfranco Follador®</small><em>€25 a persona</em></div>
+      <div><b><span data-t="t19">Degustazione guidata</span></b><small><span data-t="t20">5 vini · 1 ora · Metodo Gianfranco Follador®</span></small><em><span data-t="t21">€25 a persona</span></em></div>
     </a>
     <a class="ex rv" href="https://www.folladorprosecco.com/experience-2.html" target="_blank" rel="noopener">
       <img src="img/exp2.webp" width="700" height="467" alt="Visita della cantina" loading="lazy" decoding="async">
-      <div><b>Visita + degustazione</b><small>Tra storia e innovazione</small><em>€35 a persona</em></div>
+      <div><b><span data-t="t24">Visita + degustazione</span></b><small><span data-t="t25">Tra storia e innovazione</span></small><em><span data-t="t22">€35 a persona</span></em></div>
     </a>
     <a class="ex rv" href="https://www.folladorprosecco.com/experience-3.html" target="_blank" rel="noopener">
       <img src="img/exp3.webp" width="700" height="467" alt="Degustazione tra i vigneti" loading="lazy" decoding="async">
-      <div><b>Degustazione con vista</b><small>Un'esperienza esclusiva tra i vigneti</small><em>€65 a persona</em></div>
+      <div><b><span data-t="t26">Degustazione con vista</span></b><small><span data-t="t27">Un'esperienza esclusiva tra i vigneti</span></small><em><span data-t="t23">€65 a persona</span></em></div>
     </a>
     <a class="ex rv" href="https://www.folladorprosecco.com/experience-4.html" target="_blank" rel="noopener">
       <img src="img/exp4.webp" width="700" height="467" alt="Eventi privati in cantina" loading="lazy" decoding="async">
-      <div><b>Esperienze su misura</b><small>Eventi privati e aziendali</small><em>Su richiesta</em></div>
+      <div><b><span data-t="t28">Esperienze su misura</span></b><small><span data-t="t29">Eventi privati e aziendali</span></small><em><span data-t="t30">Su richiesta</span></em></div>
     </a>
   </div>
-  <a class="btn rv" href="https://www.folladorprosecco.com/experiences.html" target="_blank" rel="noopener">Prenota la tua visita</a>
+  <a class="btn rv" href="https://www.folladorprosecco.com/experiences.html" target="_blank" rel="noopener"><span data-t="t31">Prenota la tua visita</span></a>
 
-  <div class="sec rv"><span>La nostra storia</span><h2>Dal 1769</h2></div>
+  <div class="sec rv"><span><span data-t="t32">La nostra storia</span></span><h2><span data-t="t33">Dal 1769</span></h2></div>
 
   <a class="banner rv" href="https://www.folladorprosecco.com/heritage.html" target="_blank" rel="noopener">
     <img src="img/storia.webp" width="900" height="600" alt="Vendemmia storica della famiglia Follador" loading="lazy" decoding="async">
-    <div><b>Una famiglia, oltre 250 anni</b><small>Dal premio del Doge di Venezia a oggi</small></div>
+    <div><b><span data-t="t34">Una famiglia, oltre 250 anni</span></b><small><span data-t="t35">Dal premio del Doge di Venezia a oggi</span></small></div>
   </a>
   <a class="banner rv" href="https://www.folladorprosecco.com/region.html" target="_blank" rel="noopener">
     <img src="img/colline.webp" width="900" height="600" alt="Colline UNESCO del Conegliano Valdobbiadene" loading="lazy" decoding="async">
-    <div><b>Le colline UNESCO</b><small>Il territorio del Conegliano Valdobbiadene DOCG</small></div>
+    <div><b><span data-t="t36">Le colline UNESCO</span></b><small><span data-t="t37">Il territorio del Conegliano Valdobbiadene DOCG</span></small></div>
   </a>
   <a class="lk rv" href="https://www.folladorprosecco.com/" target="_blank" rel="noopener">
     <img src="img/hero.webp" width="1080" height="1350" alt="Follador Prosecco" loading="lazy" decoding="async">
-    <span><b>Sito ufficiale</b><small>folladorprosecco.com</small></span><span class="ar">›</span>
+    <span><b><span data-t="t38">Sito ufficiale</span></b><small>folladorprosecco.com</small></span><span class="ar">›</span>
   </a>
 
-  <div class="sec rv"><span>Contatti</span><h2>Restiamo in contatto</h2></div>
+  <div class="sec rv"><span><span data-t="t39">Contatti</span></span><h2><span data-t="t40">Restiamo in contatto</span></h2></div>
   <div class="soc rv">
     <a href="https://www.instagram.com/proseccofollador/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 100 9.8 4.9 4.9 0 000-9.8zm0 8.1a3.2 3.2 0 110-6.4 3.2 3.2 0 010 6.4zm5.1-9.4a1.1 1.1 0 100 2.3 1.1 1.1 0 000-2.3z"/></svg>Instagram</a>
     <a href="https://www.linkedin.com/company/follador-prosecco-dal-1769/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 110-4.2 2.1 2.1 0 010 4.2zM7.1 20.5H3.5V9h3.6v11.5z"/></svg>LinkedIn</a>
     <a href="mailto:info@folladorprosecco.com"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 011 1v12a1 1 0 01-1 1H3a1 1 0 01-1-1V6a1 1 0 011-1zm9 7.2L4.5 7v.2L12 12.4l7.5-5.2V7L12 12.2z"/></svg>E-mail</a>
-    <a href="tel:+390438898222"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Telefono</a>
+    <a href="tel:+390438898222"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg><span data-t="t41">Telefono</span></a>
   </div>
 
   <footer>
-    Follador Prosecco · Col San Martino (TV), Italia<br>
+    Follador Prosecco · Col San Martino (TV), <span data-t="tz">Italia</span><br>
     <a href="tel:+390438898222">+39 0438 898222</a> · <a href="mailto:info@folladorprosecco.com">info@folladorprosecco.com</a>
-    <p class="eta">Bevi responsabilmente. La vendita di alcolici è riservata ai maggiorenni.</p>
+    <p class="eta"><span data-t="t42">Bevi responsabilmente. La vendita di alcolici è riservata ai maggiorenni.</span></p>
   </footer>
 </main>
 
 <script>
+// lingua: IT (default), EN, PT
+(function(){var T={"t0": {"en": "Over 250 years of excellence<br>in the Prosecco hills", "pt": "Mais de 250 anos de excelência<br>nas colinas do Prosecco"}, "t1": {"en": "Col San Martino · Treviso · UNESCO Hills", "pt": "Col San Martino · Treviso · Colinas UNESCO"}, "t2": {"en": "CHRISTMAS PROMO · −15%", "pt": "PROMO DE NATAL · −15%"}, "t3": {"en": "Give the gift of a Follador toast", "pt": "Presenteie com um brinde Follador"}, "t4": {"en": "Gift boxes, Magnums and the Premium Collection with ice bag.", "pt": "Caixas de presente, Magnum e a Premium Collection com bolsa térmica."}, "t5": {"en": "See the Christmas offers", "pt": "Ver as ofertas de Natal"}, "t6": {"en": "Order by December 11 to receive it in time for Christmas", "pt": "Peça até 11 de dezembro para receber a tempo do Natal"}, "t7": {"en": "A promo for a good cause, together with the Gianluca Vialli Foundation", "pt": "Uma promoção por uma boa causa, junto com a Fundação Gianluca Vialli"}, "t8": {"en": "Online shop", "pt": "Loja online"}, "t9": {"en": "Our wines", "pt": "Nossos vinhos"}, "t10": {"en": "Follador Shop", "pt": "Loja Follador"}, "t11": {"en": "Straight from the winery to your door", "pt": "Direto da vinícola para a sua casa"}, "t12": {"en": "Conegliano Valdobbiadene, our iconic wines", "pt": "Conegliano Valdobbiadene, nossos ícones"}, "t13": {"en": "Gift ideas", "pt": "Ideias de presente"}, "t14": {"en": "Kits, gift boxes and Grappa", "pt": "Kits, caixas de presente e Grappa"}, "t15": {"en": "Large formats", "pt": "Grandes formatos"}, "t16": {"en": "Magnum and Jeroboam for the holidays", "pt": "Magnum e Jeroboam para as festas"}, "t17": {"en": "At the winery", "pt": "Na vinícola"}, "t18": {"en": "Our experiences", "pt": "Nossas experiências"}, "t19": {"en": "Guided tasting", "pt": "Degustação guiada"}, "t20": {"en": "5 wines · 1 hour · Gianfranco Follador Method®", "pt": "5 vinhos · 1 hora · Método Gianfranco Follador®"}, "t21": {"en": "€25 per person", "pt": "€25 por pessoa"}, "t22": {"en": "€35 per person", "pt": "€35 por pessoa"}, "t23": {"en": "€65 per person", "pt": "€65 por pessoa"}, "t24": {"en": "Tour + tasting", "pt": "Visita + degustação"}, "t25": {"en": "Between history and innovation", "pt": "Entre história e inovação"}, "t26": {"en": "Tasting with a view", "pt": "Degustação com vista"}, "t27": {"en": "An exclusive experience among the vineyards", "pt": "Uma experiência exclusiva entre os vinhedos"}, "t28": {"en": "Tailor-made experiences", "pt": "Experiências sob medida"}, "t29": {"en": "Private and corporate events", "pt": "Eventos privados e corporativos"}, "t30": {"en": "On request", "pt": "Sob consulta"}, "t31": {"en": "Book your visit", "pt": "Reserve sua visita"}, "t32": {"en": "Our story", "pt": "Nossa história"}, "t33": {"en": "Since 1769", "pt": "Desde 1769"}, "t34": {"en": "One family, over 250 years", "pt": "Uma família, mais de 250 anos"}, "t35": {"en": "From the Doge of Venice's award to today", "pt": "Do prêmio do Doge de Veneza até hoje"}, "t36": {"en": "The UNESCO hills", "pt": "As colinas UNESCO"}, "t37": {"en": "The Conegliano Valdobbiadene DOCG territory", "pt": "O território do Conegliano Valdobbiadene DOCG"}, "t38": {"en": "Official website", "pt": "Site oficial"}, "t39": {"en": "Contact", "pt": "Contato"}, "t40": {"en": "Stay in touch", "pt": "Fale com a gente"}, "t41": {"en": "Phone", "pt": "Telefone"}, "t42": {"en": "Drink responsibly. Alcohol sales are restricted to adults of legal drinking age.", "pt": "Beba com moderação. Venda de bebidas alcoólicas proibida para menores de 18 anos."}, "tz": {"en": "Italy", "pt": "Itália"}};
+var els=[].slice.call(document.querySelectorAll('[data-t]'));els.forEach(function(e){e._it=e.innerHTML});
+var tit={it:document.title,en:'Follador Prosecco · Since 1769',pt:'Follador Prosecco · Desde 1769'};
+function set(l){els.forEach(function(e){var k=e.getAttribute('data-t');e.innerHTML=l==='it'?e._it:(T[k]&&T[k][l])||e._it});
+document.documentElement.lang=l;document.title=tit[l];
+[].forEach.call(document.querySelectorAll('.lang button'),function(b){b.setAttribute('aria-pressed',b.getAttribute('data-l')===l)});
+try{localStorage.setItem('folLang',l)}catch(x){}}
+[].forEach.call(document.querySelectorAll('.lang button'),function(b){b.addEventListener('click',function(){set(b.getAttribute('data-l'))})});
+var l=null;try{l=localStorage.getItem('folLang')}catch(x){}
+if(!l){var n=(navigator.language||'it').slice(0,2).toLowerCase();l=n==='pt'?'pt':n==='en'?'en':'it';}
+set(l);})();
 // nasconde l'avviso di spedizione dopo l'11 dicembre (ora italiana)
 (function(){var d=new Date(),f=new Date(d.getFullYear(),11,12);if(d>=f||d.getMonth()<10){var s=document.getElementById('scad');if(s)s.remove();}})();
 // rivelazione allo scorrimento
