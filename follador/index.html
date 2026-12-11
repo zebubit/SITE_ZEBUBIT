@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Follador Prosecco · Dal 1769</title>
+<meta name="description" content="Follador Prosecco, dal 1769 sulle colline UNESCO di Col San Martino. Promo di Natale, shop online, degustazioni ed esperienze in cantina.">
+<meta property="og:title" content="Follador Prosecco · Dal 1769">
+<meta property="og:description" content="Promo di Natale, shop online ed esperienze in cantina tra le colline UNESCO.">
+<meta property="og:image" content="https://dionefolador.com/follador/img/hero.webp">
+<meta name="theme-color" content="#0d0c0a">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#0d0c0a;--card:#17150f;--line:rgba(212,180,110,.22);--gold:#d4b46e;--gold2:#f1dca3;--txt:#f4efe4;--mut:#bdb4a2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--txt);font-family:Montserrat,system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:480px;margin:0 auto;padding:0 18px 40px}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+
+/* hero */
+.hero{position:relative;max-width:480px;margin:0 auto;aspect-ratio:4/5;overflow:hidden}
+.hero>img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,12,10,.15) 0%,rgba(13,12,10,0) 35%,rgba(13,12,10,.75) 75%,var(--bg) 100%)}
+.hero-in{position:absolute;left:0;right:0;bottom:22px;z-index:2;text-align:center;padding:0 20px}
+.logo{width:190px;margin:0 auto 14px}
+.hero h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-style:italic;font-size:1.55rem;line-height:1.2}
+.hero p{color:var(--mut);font-size:.82rem;margin-top:6px;letter-spacing:.04em}
+
+/* titoli sezione */
+.sec{margin:34px 0 14px;text-align:center}
+.sec span{display:block;color:var(--gold);font-size:.68rem;letter-spacing:.32em;text-transform:uppercase}
+.sec h2{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:1.7rem;margin-top:4px}
+
+/* natale */
+.natale{position:relative;display:block;margin-top:8px;border-radius:18px;overflow:hidden;background:linear-gradient(135deg,#3a1015,#1d0a0c);border:1px solid rgba(241,220,163,.35);padding:22px 20px;text-align:center}
+.natale .pill{display:inline-block;background:var(--gold);color:#1d0a0c;font-weight:600;font-size:.72rem;letter-spacing:.12em;padding:5px 12px;border-radius:99px}
+.natale h2{font-family:"Cormorant Garamond",serif;font-size:2rem;font-weight:600;margin:10px 0 2px}
+.natale p{color:#e6d6c8;font-size:.86rem}
+.natale img{width:72%;max-width:260px;margin:14px auto 4px;border-radius:12px}
+.btn{display:block;margin-top:14px;background:linear-gradient(90deg,var(--gold),var(--gold2));color:#14110b;font-weight:600;font-size:.9rem;padding:14px;border-radius:12px;text-align:center;position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;left:0;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transform:translateX(-120%);animation:luce 3.2s ease-in-out infinite}
+@keyframes luce{0%,60%{transform:translateX(-120%)}100%{transform:translateX(320%)}}
+.scad{margin-top:10px;font-size:.74rem;color:var(--gold2)}
+.vialli{margin-top:8px;font-size:.72rem;color:#cdbfb2}
+
+/* link card */
+.lk{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px;margin-top:10px;transition:border-color .2s,transform .2s}
+.lk:active{transform:scale(.98)}
+.lk:hover{border-color:var(--gold)}
+.lk img{width:74px;height:74px;object-fit:cover;border-radius:11px;flex:none}
+.lk b{display:block;font-weight:600;font-size:.95rem}
+.lk small{display:block;color:var(--mut);font-size:.78rem;margin-top:2px}
+.lk em{font-style:normal;color:var(--gold);font-weight:600;font-size:.8rem}
+.lk .ar{margin-left:auto;color:var(--gold);font-size:1.1rem;padding-right:4px}
+
+/* esperienze grid */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ex{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.ex img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.ex div{padding:10px 11px 12px}
+.ex b{display:block;font-size:.86rem;line-height:1.3}
+.ex small{display:block;color:var(--mut);font-size:.72rem;margin-top:3px}
+.ex em{display:block;font-style:normal;color:var(--gold);font-weight:600;font-size:.8rem;margin-top:6px}
+
+/* banner foto */
+.banner{position:relative;display:block;border-radius:18px;overflow:hidden;margin-top:10px}
+.banner img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(0,0,0,.8))}
+.banner div{position:absolute;left:16px;right:16px;bottom:14px;z-index:2}
+.banner b{font-family:"Cormorant Garamond",serif;font-size:1.45rem;font-weight:600;display:block;line-height:1.15}
+.banner small{color:#e5dccb;font-size:.78rem}
+
+/* social */
+.soc{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:10px}
+.soc a{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 4px;text-align:center;font-size:.7rem;color:var(--mut)}
+.soc svg{width:24px;height:24px;margin:0 auto 6px;display:block;fill:var(--gold)}
+
+footer{text-align:center;color:#8d8576;font-size:.72rem;margin-top:34px;line-height:1.7}
+footer a{color:var(--gold)}
+.eta{margin-top:6px;font-size:.66rem;color:#6f685c}
+
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.btn::after{animation:none}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img src="img/hero.webp" width="1080" height="1350" alt="Calice e bottiglia di Prosecco Follador" fetchpriority="high">
+  <div class="hero-in">
+    <img class="logo" src="img/logo.webp" width="500" height="263" alt="Follador dal 1769">
+    <h1>Oltre 250 anni di eccellenza<br>sulle colline del Prosecco</h1>
+    <p>Col San Martino · Treviso · Colline UNESCO</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <a class="natale rv" href="https://shop.folladorprosecco.com/collections/promo-natalizia" target="_blank" rel="noopener">
+    <span class="pill">PROMO DI NATALE · −15%</span>
+    <h2>Regala un brindisi Follador</h2>
+    <p>Confezioni regalo, Magnum e la Premium Collection con borsa termica.</p>
+    <img src="img/natale.webp" width="800" height="800" alt="Confezione regalo Follador" loading="lazy" decoding="async">
+    <span class="btn">Scopri le offerte di Natale</span>
+    <p class="scad" id="scad">Ordina entro l'11 dicembre per riceverlo in tempo per Natale</p>
+    <p class="vialli">Una promo per una buona causa, insieme alla Fondazione Gianluca Vialli</p>
+  </a>
+
+  <div class="sec rv"><span>Shop online</span><h2>I nostri vini</h2></div>
+
+  <a class="lk rv" href="https://shop.folladorprosecco.com/" target="_blank" rel="noopener">
+    <img src="img/shop.webp" width="800" height="800" alt="Bottiglie Follador" loading="lazy" decoding="async">
+    <span><b>Shop Follador</b><small>Spedizione a casa tua, direttamente dalla cantina</small></span><span class="ar">›</span>
+  </a>
+  <a class="lk rv" href="https://shop.folladorprosecco.com/collections/superiore" target="_blank" rel="noopener">
+    <img src="img/pour.webp" width="800" height="600" alt="Prosecco Superiore versato nel calice" loading="lazy" decoding="async">
+    <span><b>Prosecco Superiore DOCG</b><small>Conegliano Valdobbiadene, i nostri iconici</small></span><span class="ar">›</span>
+  </a>
+  <a class="lk rv" href="https://shop.folladorprosecco.com/collections/gift-sets" target="_blank" rel="noopener">
+    <img src="img/natale.webp" width="800" height="800" alt="Idee regalo Follador" loading="lazy" decoding="async">
+    <span><b>Idee regalo</b><small>Kit, confezioni e Grappa</small></span><span class="ar">›</span>
+  </a>
+  <a class="lk rv" href="https://shop.folladorprosecco.com/collections/large-formats" target="_blank" rel="noopener">
+    <img src="img/shop.webp" width="800" height="800" alt="Grandi formati Follador" loading="lazy" decoding="async">
+    <span><b>Grandi formati</b><small>Magnum e Jeroboam per le feste</small></span><span class="ar">›</span>
+  </a>
+
+  <div class="sec rv"><span>In cantina</span><h2>Le nostre esperienze</h2></div>
+
+  <div class="grid">
+    <a class="ex rv" href="https://www.folladorprosecco.com/experience-1.html" target="_blank" rel="noopener">
+      <img src="img/exp1.webp" width="700" height="467" alt="Degustazione guidata" loading="lazy" decoding="async">
+      <div><b>Degustazione guidata</b><small>5 vini · 1 ora · Metodo Gianfranco Follador®</small><em>€25 a persona</em></div>
+    </a>
+    <a class="ex rv" href="https://www.folladorprosecco.com/experience-2.html" target="_blank" rel="noopener">
+      <img src="img/exp2.webp" width="700" height="467" alt="Visita della cantina" loading="lazy" decoding="async">
+      <div><b>Visita + degustazione</b><small>Tra storia e innovazione</small><em>€35 a persona</em></div>
+    </a>
+    <a class="ex rv" href="https://www.folladorprosecco.com/experience-3.html" target="_blank" rel="noopener">
+      <img src="img/exp3.webp" width="700" height="467" alt="Degustazione tra i vigneti" loading="lazy" decoding="async">
+      <div><b>Degustazione con vista</b><small>Un'esperienza esclusiva tra i vigneti</small><em>€65 a persona</em></div>
+    </a>
+    <a class="ex rv" href="https://www.folladorprosecco.com/experience-4.html" target="_blank" rel="noopener">
+      <img src="img/exp4.webp" width="700" height="467" alt="Eventi privati in cantina" loading="lazy" decoding="async">
+      <div><b>Esperienze su misura</b><small>Eventi privati e aziendali</small><em>Su richiesta</em></div>
+    </a>
+  </div>
+  <a class="btn rv" href="https://www.folladorprosecco.com/experiences.html" target="_blank" rel="noopener">Prenota la tua visita</a>
+
+  <div class="sec rv"><span>La nostra storia</span><h2>Dal 1769</h2></div>
+
+  <a class="banner rv" href="https://www.folladorprosecco.com/heritage.html" target="_blank" rel="noopener">
+    <img src="img/storia.webp" width="900" height="600" alt="Vendemmia storica della famiglia Follador" loading="lazy" decoding="async">
+    <div><b>Una famiglia, oltre 250 anni</b><small>Dal premio del Doge di Venezia a oggi</small></div>
+  </a>
+  <a class="banner rv" href="https://www.folladorprosecco.com/region.html" target="_blank" rel="noopener">
+    <img src="img/colline.webp" width="900" height="600" alt="Colline UNESCO del Conegliano Valdobbiadene" loading="lazy" decoding="async">
+    <div><b>Le colline UNESCO</b><small>Il territorio del Conegliano Valdobbiadene DOCG</small></div>
+  </a>
+  <a class="lk rv" href="https://www.folladorprosecco.com/" target="_blank" rel="noopener">
+    <img src="img/hero.webp" width="1080" height="1350" alt="Follador Prosecco" loading="lazy" decoding="async">
+    <span><b>Sito ufficiale</b><small>folladorprosecco.com</small></span><span class="ar">›</span>
+  </a>
+
+  <div class="sec rv"><span>Contatti</span><h2>Restiamo in contatto</h2></div>
+  <div class="soc rv">
+    <a href="https://www.instagram.com/proseccofollador/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 100 9.8 4.9 4.9 0 000-9.8zm0 8.1a3.2 3.2 0 110-6.4 3.2 3.2 0 010 6.4zm5.1-9.4a1.1 1.1 0 100 2.3 1.1 1.1 0 000-2.3z"/></svg>Instagram</a>
+    <a href="https://www.linkedin.com/company/follador-prosecco-dal-1769/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 110-4.2 2.1 2.1 0 010 4.2zM7.1 20.5H3.5V9h3.6v11.5z"/></svg>LinkedIn</a>
+    <a href="mailto:info@folladorprosecco.com"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 011 1v12a1 1 0 01-1 1H3a1 1 0 01-1-1V6a1 1 0 011-1zm9 7.2L4.5 7v.2L12 12.4l7.5-5.2V7L12 12.2z"/></svg>E-mail</a>
+    <a href="tel:+390438898222"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Telefono</a>
+  </div>
+
+  <footer>
+    Follador Prosecco · Col San Martino (TV), Italia<br>
+    <a href="tel:+390438898222">+39 0438 898222</a> · <a href="mailto:info@folladorprosecco.com">info@folladorprosecco.com</a>
+    <p class="eta">Bevi responsabilmente. La vendita di alcolici è riservata ai maggiorenni.</p>
+  </footer>
+</main>
+
+<script>
+// nasconde l'avviso di spedizione dopo l'11 dicembre (ora italiana)
+(function(){var d=new Date(),f=new Date(d.getFullYear(),11,12);if(d>=f||d.getMonth()<10){var s=document.getElementById('scad');if(s)s.remove();}})();
+// rivelazione allo scorrimento
+(function(){var els=document.querySelectorAll('.rv');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('on')});return;}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}})},{rootMargin:'0px 0px -8% 0px'});els.forEach(function(e){io.observe(e)});})();
+</script>
+</body>
+</html>
