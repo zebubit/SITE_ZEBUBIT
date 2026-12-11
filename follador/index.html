@@ -105,7 +105,7 @@ footer a{color:var(--gold)}
 
 <header class="hero">
   <button type="button" class="snd" id="snd" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0014 8v8a4.5 4.5 0 002.5-4z"/></svg><span class="bars"><i></i><i></i><i></i></span><span data-t="sn">Musica</span></button>
-  <audio id="aud" src="audio/autunno.mp3" preload="none" loop></audio>
+  <audio id="aud" src="audio/autunno.mp3" preload="auto" loop autoplay></audio>
   <div class="lang" role="group" aria-label="Lingua / Language / Idioma"><button type="button" data-l="it">IT</button><button type="button" data-l="en">EN</button><button type="button" data-l="pt">PT</button></div>
   <img src="img/hero.webp" width="1080" height="1350" alt="Calice e bottiglia di Prosecco Follador" fetchpriority="high">
   <div class="hero-in">
@@ -212,9 +212,17 @@ try{localStorage.setItem('folLang',l)}catch(x){}}
 var l=null;try{l=localStorage.getItem('folLang')}catch(x){}
 if(!l){var n=(navigator.language||'it').slice(0,2).toLowerCase();l=n==='pt'?'pt':n==='en'?'en':'it';}
 set(l);})();
-// musica (il cellulare blocca l'autoplay: parte al tocco)
-(function(){var b=document.getElementById('snd'),a=document.getElementById('aud');a.volume=.55;
-b.addEventListener('click',function(){if(a.paused){a.play();b.classList.add('on');b.setAttribute('aria-pressed','true')}else{a.pause();b.classList.remove('on');b.setAttribute('aria-pressed','false')}});})();
+// musica: prova a partire subito; se il browser blocca, parte al primo tocco
+(function(){var b=document.getElementById('snd'),a=document.getElementById('aud'),man=false;a.volume=.55;
+function ui(on){b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false')}
+function play(){var p=a.play();if(p&&p.then){p.then(function(){ui(true)}).catch(function(){})}else ui(true)}
+function first(e){if(e&&e.target&&e.target.closest&&e.target.closest('#snd'))return;off();if(!man&&a.paused)play()}
+var ev=['pointerdown','touchend','click','keydown'];
+function off(){ev.forEach(function(e){document.removeEventListener(e,first,true)})}
+ev.forEach(function(e){document.addEventListener(e,first,true)});
+a.addEventListener('playing',function(){ui(true);off()});
+b.addEventListener('click',function(e){e.stopPropagation();man=true;off();if(a.paused)play();else{a.pause();ui(false)}});
+play();})();
 // nasconde l'avviso di spedizione dopo l'11 dicembre (ora italiana)
 (function(){var d=new Date(),f=new Date(d.getFullYear(),11,12);if(d>=f||d.getMonth()<10){var s=document.getElementById('scad');if(s)s.remove();}})();
 // rivelazione allo scorrimento
